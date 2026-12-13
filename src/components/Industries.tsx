@@ -25,7 +25,7 @@ export function Industries() {
     },
     {
       title: "E-commerce & Retail",
-      description: "End-to-end validation of storefronts, checkout, and payment flows across devices and traffic conditions.",
+      description: "Custom storefronts, retail billing apps, and end-to-end validation of checkout and payment flows across devices.",
       icon: ShoppingCart,
     },
     {
@@ -59,7 +59,7 @@ export function Industries() {
             Industries We Serve
           </h2>
           <p className="text-slate-600 text-lg">
-            From civil engineering to aerospace, our QA team adapts to the compliance, risk, and quality standards of your industry.
+            From retail &amp; jewellery to aerospace, our engineering and QA teams adapt to the compliance, speed, and quality needs of your industry.
           </p>
         </div>
 

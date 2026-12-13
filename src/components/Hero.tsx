@@ -30,7 +30,7 @@ export function Hero() {
           >
             Welcome to TestingNova <br className="hidden lg:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-accent-500">
-              Your Trusted Software Testing Partner
+              Your Software Development &amp; QA Partner
             </span>
           </motion.h1>
 
@@ -40,34 +40,34 @@ export function Hero() {
             transition={{ duration: 0.4 }}
             className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed"
           >
-            TestingNova is powered by a skilled QA team with 7+ years of real industry experience. We specialize in Manual Testing, Automation, Performance Testing, API Testing, and Mobile App Testing.
+            TestingNova brings 7+ years of experience in website building, mobile app development, and custom digital solutions — alongside Manual Testing, Playwright &amp; Selenium Automation, Performance, API, and Mobile QA expertise.
           </motion.p>
 
           <motion.div
             initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4"
+            className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-4"
           >
             <a
               href="#free-audit"
-              className="w-full sm:w-auto px-8 py-4 rounded-lg bg-gradient-to-r from-brand-500 to-accent-500 text-white font-medium hover:opacity-90 transition-opacity flex items-center justify-center gap-2 group shadow-lg shadow-brand-500/25"
+              className="w-full sm:w-auto px-8 py-4 rounded-lg bg-gradient-to-r from-brand-500 to-accent-500 text-white font-medium hover:opacity-90 transition-opacity flex items-center justify-center gap-2 group shadow-lg shadow-brand-500/25 whitespace-nowrap"
             >
-              <Sparkles className="w-4 h-4" />
+              <Sparkles className="w-4 h-4 shrink-0" />
               Get Free QA Audit
             </a>
             <a
               href="#contact"
-              className="w-full sm:w-auto px-8 py-4 rounded-lg bg-brand-600 text-white font-medium hover:bg-brand-900 transition-colors flex items-center justify-center gap-2 group"
+              className="w-full sm:w-auto px-8 py-4 rounded-lg bg-brand-600 text-white font-medium hover:bg-brand-900 transition-colors flex items-center justify-center gap-2 group whitespace-nowrap"
             >
-              Contact Us
-              <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              Start a Project
+              <ChevronRight className="w-4 h-4 shrink-0 group-hover:translate-x-1 transition-transform" />
             </a>
             <a
-              href="#services"
-              className="w-full sm:w-auto px-8 py-4 rounded-lg bg-white text-slate-700 font-medium hover:bg-slate-50 transition-colors border border-slate-200 flex items-center justify-center"
+              href="#products"
+              className="w-full sm:w-auto px-8 py-4 rounded-lg bg-white text-slate-700 font-medium hover:bg-slate-50 transition-colors border border-slate-200 flex items-center justify-center whitespace-nowrap"
             >
-              View Our Services
+              Explore Our App
             </a>
           </motion.div>
 
@@ -79,11 +79,11 @@ export function Hero() {
           >
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-accent-500" />
-              <span>Quality First</span>
+              <span>End-to-End Engineering</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-accent-500" />
-              <span>Transparency</span>
+              <span>Quality First</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-accent-500" />
@@ -91,7 +91,7 @@ export function Hero() {
             </div>
              <div className="flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-accent-500" />
-              <span>Customer Satisfaction</span>
+              <span>Transparent Pricing</span>
             </div>
           </motion.div>
         </div>

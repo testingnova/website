@@ -7,6 +7,7 @@ import { MotionConfig } from 'motion/react';
 import { Header, Footer } from '@/src/components/Layout';
 import { Hero } from '@/src/components/Hero';
 import { Services } from '@/src/components/Services';
+import { Products } from '@/src/components/Products';
 import { Industries } from '@/src/components/Industries';
 import { Pricing } from '@/src/components/Pricing';
 import { FreeAudit } from '@/src/components/FreeAudit';
@@ -23,6 +24,7 @@ export default function App() {
         <main className="flex-grow">
           <Hero />
           <Services />
+          <Products />
           <Industries />
           <Pricing />
           <FreeAudit />

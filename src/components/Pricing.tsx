@@ -55,6 +55,8 @@ export function Pricing() {
   ];
 
   const aLaCarte = [
+    { name: "Website & Landing Page Build", price: "Custom", unit: "/quote" },
+    { name: "Mobile App & Digital Solutions", price: "Custom", unit: "/quote" },
     { name: "Test Automation Setup", price: "₹50,000", unit: "/one-time" },
     { name: "Performance Testing Only", price: "₹30,000", unit: "/per application" },
     { name: "Mobile App Testing", price: "₹35,000", unit: "/per app" },
@@ -138,9 +140,9 @@ export function Pricing() {
           transition={{ duration: 0.4 }}
           className="bg-brand-50 rounded-2xl p-8 md:p-10"
         >
-          <h3 className="text-xl font-display font-bold text-slate-900 mb-1">À La Carte Services</h3>
-          <p className="text-slate-600 text-sm mb-8">Need a specific testing service? Choose individual components.</p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <h3 className="text-xl font-display font-bold text-slate-900 mb-1">Custom Development &amp; À La Carte QA</h3>
+          <p className="text-slate-600 text-sm mb-8">Looking to build a website, mobile app, or add a specific QA service? Pick what you need.</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {aLaCarte.map((service) => (
               <div key={service.name} className="bg-white rounded-xl p-5 border border-slate-100">
                 <h4 className="font-semibold text-slate-900 text-sm mb-2">{service.name}</h4>

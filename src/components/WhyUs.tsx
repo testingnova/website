@@ -13,7 +13,7 @@ export function WhyUs() {
               About TestingNova
             </h2>
             <p className="text-slate-300 text-lg leading-relaxed">
-              We are a globally trusted QA partner providing innovative and efficient testing solutions. Our expertise ensures high-quality deliveries, faster releases, and bug-free user experiences.
+              We are a software development and QA partner building modern websites, mobile apps, and custom digital solutions backed by rigorous quality engineering.
             </p>
         </div>
 
@@ -30,7 +30,7 @@ export function WhyUs() {
                 </div>
                 <h3 className="text-xl font-bold mb-3 text-white">Our Mission</h3>
                 <p className="text-slate-300 leading-relaxed text-sm">
-                    At TestingNova, our mission is to provide top-quality, reliable software testing solutions to businesses of all sizes that improve user experience and reduce production defects.
+                    At TestingNova, our mission is to build reliable websites, apps, and custom digital products while providing thorough software testing that reduces production defects.
                 </p>
             </motion.div>
 
@@ -46,7 +46,7 @@ export function WhyUs() {
                 </div>
                 <h3 className="text-xl font-bold mb-3 text-white">Our Vision</h3>
                 <p className="text-slate-300 leading-relaxed text-sm">
-                    To become a globally trusted QA partner providing innovative and efficient testing solutions. We aim to stay at the forefront of automation methodologies to support agile teams globally.
+                    To become a globally trusted technology and QA partner delivering practical digital products, modern automation, and dependable software experiences.
                 </p>
             </motion.div>
 
@@ -62,25 +62,25 @@ export function WhyUs() {
                 </div>
                 <h3 className="text-xl font-bold mb-3 text-white">Our Expertise</h3>
                 <p className="text-slate-300 leading-relaxed text-sm">
-                    TestingNova is powered by a skilled QA team with 7+ years of real industry experience. We specialize in Manual Testing, Automation (Playwright, Selenium), Performance Testing, API Testing, and Mobile App Testing.
+                    TestingNova brings 7+ years of experience across full-stack web and Android app development (including our published JewelCalc app) as well as Manual, Playwright, Selenium, Performance, and API testing.
                 </p>
             </motion.div>
         </div>
 
         <div className="mt-16 pt-12 border-t border-slate-800 grid lg:grid-cols-2 gap-12 items-center">
             <div>
-                <h3 className="text-2xl font-bold mb-4 font-display">End-to-End Software Testing Solutions</h3>
+                <h3 className="text-2xl font-bold mb-4 font-display">From Concept to Production Launch</h3>
                 <p className="text-slate-300 leading-relaxed text-sm mb-6">
-                  Ensure your software's success with TestingNova's comprehensive testing services. Our meticulous approach guarantees that your application is free from bugs and glitches. We conduct various testing types, including functional, performance, and security testing, to ensure that your software meets all quality requirements before launch.
+                  Whether you need a high-converting website, a custom Android app published to Google Play, or end-to-end QA for an existing platform, TestingNova handles architecture, UI/UX, development, and rigorous testing under one roof.
                 </p>
-                <a href="#services" className="text-brand-400 hover:text-brand-300 font-medium text-sm transition-colors flex items-center gap-1">
-                    Discover our methods <span>→</span>
+                <a href="#products" className="text-brand-400 hover:text-brand-300 font-medium text-sm transition-colors flex items-center gap-1">
+                    See our live Google Play app <span>→</span>
                 </a>
             </div>
             <div>
                 <h3 className="text-2xl font-bold mb-4 font-display">Streamlined Business Processes</h3>
                 <p className="text-slate-300 leading-relaxed text-sm mb-6">
-                 Transform your business operations with automation solutions from TestingNova. We analyze your processes and implement custom automation tools that increase efficiency and reduce manual effort. This not only saves time but also minimizes errors, allowing your team to focus on more strategic tasks.
+                 Transform your operations with custom digital tools and test automation from TestingNova. We digitize manual workflows, build real-time sync portals, and automate repetitive testing so your team can ship faster with confidence.
                 </p>
                 <a href="#contact" className="text-brand-400 hover:text-brand-300 font-medium text-sm transition-colors flex items-center gap-1">
                     Contact our experts <span>→</span>

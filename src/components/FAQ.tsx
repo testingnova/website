@@ -4,6 +4,16 @@ import { ChevronDown } from "lucide-react";
 
 const faqs = [
   {
+    question: "What website and app development services do you offer?",
+    answer:
+      "We build responsive business websites, modern React/TypeScript web portals, Android mobile apps (like our published JewelCalc app on Google Play), and custom digital solutions with API integrations and workflow automation.",
+  },
+  {
+    question: "What is JewelCalc on Google Play?",
+    answer:
+      "JewelCalc is TestingNova's flagship Android app and admin web portal for Indian jewellery retailers. It combines on-device OCR tag scanning, live rate syncing, itemised GST/making-charge calculations, and offline calculation history.",
+  },
+  {
     question: "What is included in the Free QA Audit?",
     answer:
       "Our free QA audit covers UI/UX issues, security vulnerabilities, performance bottlenecks, functional bugs, cross-browser compatibility, and mobile responsiveness — delivered in a prioritized report with no obligation.",
@@ -14,14 +24,9 @@ const faqs = [
       "Our primary automation expertise is Playwright alongside Selenium WebDriver, Page Object Model (POM) and hybrid frameworks, API test automation, and full CI/CD pipeline integration.",
   },
   {
-    question: "How much do your software QA testing plans cost?",
+    question: "How much do your software QA and development plans cost?",
     answer:
-      "Project packages start at ₹18,000–20,000 for Manual Testing, ₹50,000 for Automation Testing setup, and ₹1,20,000 for Complete Project Testing. A la carte services start at ₹20,000.",
-  },
-  {
-    question: "Which industries do you support?",
-    answer:
-      "We work across SaaS and enterprise software, banking and financial services, healthcare, e-commerce, EdTech, travel and hospitality, logistics, civil construction, and aerospace and defense.",
+      "QA project packages start at ₹18,000–20,000 for Manual Testing, ₹50,000 for Automation Testing setup, and ₹1,20,000 for Complete Project Testing. Website building, mobile app development, and custom digital solutions are quoted transparently based on scope.",
   },
 ];
 

@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
+  { href: "#products", label: "Products" },
   { href: "#industries", label: "Industries" },
   { href: "#pricing", label: "Pricing" },
   { href: "#free-audit", label: "Free Audit" },
@@ -110,7 +111,7 @@ export function Footer() {
               <span className="font-display font-bold text-xl text-white tracking-tight">TestingNova</span>
             </div>
             <p className="max-w-sm text-sm leading-relaxed mb-6">
-              We provide top-quality, reliable software testing solutions to businesses of all sizes that improve user experience and reduce production defects.
+              We build reliable websites, mobile apps, and custom digital solutions alongside comprehensive software QA testing for businesses of all sizes.
             </p>
             <div className="space-y-1.5 text-sm">
               <p><a href="mailto:info@testingnova.com" className="hover:text-brand-400 transition-colors">info@testingnova.com</a></p>
@@ -122,6 +123,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li><a href="#about" className="hover:text-brand-400 transition-colors">About Us</a></li>
               <li><a href="#services" className="hover:text-brand-400 transition-colors">Services</a></li>
+              <li><a href="#products" className="hover:text-brand-400 transition-colors">Products</a></li>
               <li><a href="#industries" className="hover:text-brand-400 transition-colors">Industries</a></li>
               <li><a href="#pricing" className="hover:text-brand-400 transition-colors">Pricing</a></li>
               <li><a href="#free-audit" className="hover:text-brand-400 transition-colors">Free Audit</a></li>
