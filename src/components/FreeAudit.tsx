@@ -62,16 +62,16 @@ export function FreeAudit() {
             return (
               <motion.div
                 key={benefit.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ y: 16 }}
+                whileInView={{ y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.08 }}
+                transition={{ duration: 0.4, delay: index * 0.06 }}
                 className="bg-white p-6 rounded-2xl border border-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)]"
               >
                 <div className="w-12 h-12 rounded-xl bg-brand-50 flex items-center justify-center mb-4">
                   <Icon className="w-6 h-6 text-brand-600" />
                 </div>
-                <h4 className="text-base font-semibold text-slate-900 mb-2">{benefit.title}</h4>
+                <h3 className="text-base font-semibold text-slate-900 mb-2">{benefit.title}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{benefit.description}</p>
               </motion.div>
             );
@@ -79,10 +79,10 @@ export function FreeAudit() {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ y: 16 }}
+          whileInView={{ y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          transition={{ duration: 0.4 }}
           className="bg-gradient-to-br from-slate-900 to-brand-950 rounded-3xl p-8 md:p-14 relative overflow-hidden"
         >
           <div className="absolute top-0 right-0 -translate-y-1/3 translate-x-1/4 opacity-30">
@@ -125,7 +125,7 @@ export function FreeAudit() {
                     {step.n}
                   </div>
                   <div>
-                    <h5 className="text-white font-semibold mb-1">{step.title}</h5>
+                    <h4 className="text-white font-semibold mb-1">{step.title}</h4>
                     <p className="text-slate-400 text-sm leading-relaxed">{step.description}</p>
                   </div>
                 </div>

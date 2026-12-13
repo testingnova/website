@@ -65,10 +65,10 @@ export function Pricing() {
     <section id="pricing" className="py-24 bg-white relative">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-brand-600 font-semibold tracking-wider uppercase text-sm mb-3">Pricing</h2>
-          <h3 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-6">
+          <p className="text-brand-600 font-semibold tracking-wider uppercase text-sm mb-3">Pricing</p>
+          <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-6">
             Transparent Pricing Plans
-          </h3>
+          </h2>
           <p className="text-slate-600 text-lg">
             Choose the perfect testing plan for your project. No hidden costs, just quality assurance.
           </p>
@@ -78,10 +78,10 @@ export function Pricing() {
           {plans.map((plan, index) => (
             <motion.div
               key={plan.name}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ y: 16 }}
+              whileInView={{ y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
+              transition={{ duration: 0.4, delay: index * 0.08 }}
               className={`relative rounded-2xl p-8 flex flex-col ${
                 plan.popular
                   ? "bg-slate-900 text-white shadow-2xl shadow-brand-900/20 lg:-translate-y-4 border border-slate-800"
@@ -93,9 +93,9 @@ export function Pricing() {
                   <Star className="w-3.5 h-3.5 fill-current" /> Most Popular
                 </span>
               )}
-              <h4 className={`text-xl font-bold font-display mb-1 ${plan.popular ? "text-white" : "text-slate-900"}`}>
+              <h3 className={`text-xl font-bold font-display mb-1 ${plan.popular ? "text-white" : "text-slate-900"}`}>
                 {plan.name}
-              </h4>
+              </h3>
               <p className={`text-sm mb-6 ${plan.popular ? "text-slate-300" : "text-slate-500"}`}>
                 {plan.description}
               </p>
@@ -132,18 +132,18 @@ export function Pricing() {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
+          initial={{ y: 16 }}
+          whileInView={{ y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+          transition={{ duration: 0.4 }}
           className="bg-brand-50 rounded-2xl p-8 md:p-10"
         >
-          <h4 className="text-xl font-display font-bold text-slate-900 mb-1">À La Carte Services</h4>
+          <h3 className="text-xl font-display font-bold text-slate-900 mb-1">À La Carte Services</h3>
           <p className="text-slate-600 text-sm mb-8">Need a specific testing service? Choose individual components.</p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {aLaCarte.map((service) => (
               <div key={service.name} className="bg-white rounded-xl p-5 border border-slate-100">
-                <h5 className="font-semibold text-slate-900 text-sm mb-2">{service.name}</h5>
+                <h4 className="font-semibold text-slate-900 text-sm mb-2">{service.name}</h4>
                 <div className="mb-3">
                   <span className="text-xl font-display font-bold text-slate-900">{service.price}</span>
                   <span className="text-slate-500 text-xs"> {service.unit}</span>

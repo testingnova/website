@@ -62,10 +62,10 @@ export function Services() {
     <section id="services" className="py-24 bg-white relative">
       <div className="container mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-brand-600 font-semibold tracking-wider uppercase text-sm mb-3">🛠️ SERVICES PAGE</h2>
-          <h3 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-6">
+          <p className="text-brand-600 font-semibold tracking-wider uppercase text-sm mb-3">Our Services</p>
+          <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-6">
             Our Expertise
-          </h3>
+          </h2>
           <p className="text-slate-600 text-lg">
             We offer comprehensive quality assurance and testing services to ensure that your software is reliable and performs optimally.
           </p>
@@ -77,16 +77,16 @@ export function Services() {
             return (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ y: 16 }}
+                whileInView={{ y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
+                transition={{ duration: 0.4, delay: index * 0.08 }}
                 className="p-8 rounded-2xl bg-white border border-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all flex flex-col group"
               >
                 <div className="w-14 h-14 rounded-xl bg-brand-50 flex items-center justify-center mb-6 group-hover:bg-brand-600 transition-colors shrink-0">
                   <Icon className="w-7 h-7 text-brand-600 group-hover:text-white transition-colors" />
                 </div>
-                <h4 className="text-xl font-semibold text-slate-900 mb-3">{service.title}</h4>
+                <h3 className="text-xl font-semibold text-slate-900 mb-3">{service.title}</h3>
                 <p className="text-slate-600 leading-relaxed mb-6 flex-grow">
                   {service.description}
                 </p>
